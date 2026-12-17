@@ -9,7 +9,7 @@ mavenPublish = { id = "com.vanniktech.maven.publish", version = "0.37.0" }
 android-gradlePlugin = { module = "com.android.tools.build:gradle", version.ref = "agp" }
 kotlin-gradlePlugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
 
-json = { module = "org.json:json", version = "20260814" }
+json = { module = "org.json:json", version = "20261213" }
 
 junit = { module = "junit:junit", version = "4.13.2" }
 truth = { module = "com.google.truth:truth", version = "1.4.5" }
